@@ -1,4 +1,4 @@
-# Travel English Trainer V1.4
+# Travel English Trainer V1.5
 
 90 Vokabeln und Redewendungen, 180 zweisprachige Beispielsätze, 15 Themen, 8 Lernmodi. Eigenständige PWA auf Basis des Audit Trainers V2.4.
 
@@ -16,6 +16,6 @@ Lesetraining: 3 Übungen; Dialoge: 4; Situationsfragen: 6. Themenfilter gilt fü
 ## Independent App Edition
 Manifest-ID, Start-URL und Scope sind fest auf /travel-english/ gesetzt. Der Service Worker akzeptiert nur diesen Scope und validiert App-ID und Release beim Installieren. Cache-Bereinigung betrifft nur Travel-Caches. Die bisherigen Travel-Lernstandsschluessel bleiben erhalten. Alle Dateien gemeinsam in main hochladen. Bei einer falschen bisherigen Home-Bildschirm-Verknuepfung diese erst nach Sicherung des Lernstands entfernen und die richtige URL erneut hinzufuegen. Keine gemeinsamen Website-Daten loeschen.
 
-V1.4: Kartenhintergrund grün/rot nach Bewertung; nächste Karte manuell wählen.
+V1.5: Kartenhintergrund grün/rot nach Bewertung; nächste Karte manuell wählen.
 
-V1.4: 300 vocabulary entries; existing IDs retained.
+V1.5: 300 vocabulary entries; existing IDs retained.

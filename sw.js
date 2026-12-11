@@ -1,4 +1,4 @@
-const APP='travel-english', BASE='/travel-english/', VERSION='1.4';
+const APP='travel-english', BASE='/travel-english/', VERSION='1.5';
 const PREFIX='travel-english:/travel-english/:', CACHE=PREFIX+VERSION;
 const scope=new URL(BASE,self.location.origin).href;
 const assets=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
