@@ -23,3 +23,6 @@ V1.5: 300 vocabulary entries; existing IDs retained.
 
 ## V1.6 Offline Dictionary
 315 lokale Eintraege, DE/EN-Suche, automatisch vorab erzeugte IPA, lokale Browserstimmen. Keine externen APIs. Unbekannte Woerter werden nicht uebersetzt.
+
+## V1.7 Hybrid Dictionary
+Local-first search; select input language for online fallback. MyMemory and Free Dictionary API receive search terms, without keys. Online results are cached in localStorage. Cards with a translated example can be saved under Meine Vokabeln. Missing examples are not invented. Online services may be unavailable or rate-limited. Local voice required. Custom cards and dictionary cache are device-local and not included in the existing learning-state export. Approximate reading aid is rule-based, not authoritative. No live service or iPhone test performed.
