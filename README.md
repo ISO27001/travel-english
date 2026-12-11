@@ -19,3 +19,7 @@ Manifest-ID, Start-URL und Scope sind fest auf /travel-english/ gesetzt. Der Ser
 V1.5: Kartenhintergrund grün/rot nach Bewertung; nächste Karte manuell wählen.
 
 V1.5: 300 vocabulary entries; existing IDs retained.
+
+
+## V1.6 Offline Dictionary
+315 lokale Eintraege, DE/EN-Suche, automatisch vorab erzeugte IPA, lokale Browserstimmen. Keine externen APIs. Unbekannte Woerter werden nicht uebersetzt.
